@@ -1,9 +1,4 @@
-# Lighthouse: Reporting Dashboard
-
-## OBJECTIVE
-
-The market dev team needs a way to easily interpret and understand the behavior of our **Customers**, in order to make decisions informed by their purchasing behavior. In addition to internally utilizing this data, the team also needs the ability to export reports to be received by individuals outside our organization **ODP Reps**
-
+# Lighthouse: 
 ## TERMS
 * **Customers:** Individual Purchasing accounts
 * **ODP Reps:** Sales Representatives for ODP
@@ -84,45 +79,5 @@ Individual Purchaser
 * +ORDER_COMPLETE_DATE
 * +INV_LOCATION
 * +LOCATION_NM
-
-
-## REQUIREMENTS
-
-PO: 
-
-Dashboard Overview: 
-- An ability to query for purchasing  accounts by account number and display purchasing history related to the selected record 
-- The purchasing records should contain breakdowns and summaries related to the selected account grouped historically by the **fiscal quarter**
-
-**Reports:** 
-- Number of orders purchased by an Individual Accounts 
-- Avg Spend Per Order by an Individual Accounts 
-- Avg Const Per Item by an Individual Accounts 
-- Line graph of Net_Sales grouped by month, year to date
-- Total Net Sales Spend over the YTD
-- Number of Ship to Addresses 
-- Number of Purchasers 
-- Percent of Active Purchasers 
-- Top 8 Categories ordered by Net Sales Spend descending 
-- Percent Net Sales grouped by Net Sales
-
-**Views:** 
-- Top 20 SKUs ordered by total spent descending including two calculated fields Avg Item Price and Total Spent on Item
-
-**Actions:**
-- Ability to leave comments on an Individual Account
-- Ability to export Top Purchased Items VIEW as CSV
-- Ability to export Dashboard as PDF 
-
-P1:
-- An Ability to view the price history of the most frequently purchased SKUs as a summary of the purchase history of all accounts 
-- Expand the last Fiscal year time box for viewing the purchase history of an account o incorporate the YTD time range as a selectable query option. This will necessitate the ability to combine purchase history across briefcase reports 
-
-## REFERENCE FILES
-- [ DIAGRAM Great Data Lakes](https://app.diagrams.net/#G1K39y9SitjGiC52-HmWVSkqsiiQb6HHUD)
-- [ Previous Examples:](https://datastudio.google.com/reporting/9bb23cf7-e934-48de-9edf-8ffa3570432f/page/p_fmczt3w1pc)
-- [Wireframe:](https://www.figma.com/file/Aqotq0OOqmjLuU9mYKoFHh/Lighthouse-Draft?node-id=0%3A1)
-
-
 
 
